@@ -10,8 +10,16 @@ Run it with:  python helpdesk_analysis.py
 
 import os
 
-import pandas as pd
-import matplotlib.pyplot as plt
+try:
+    import pandas as pd
+    import matplotlib.pyplot as plt
+except ImportError:
+    print("This script needs pandas and matplotlib.")
+    print("Open Command Prompt and install them with:")
+    print()
+    print("    pip install pandas matplotlib")
+    input("\nPress Enter to close this window...")
+    raise SystemExit
 
 DATA_FILE = "data/helpdesk_tickets.csv"
 
@@ -87,4 +95,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as error:
+        print("Something went wrong:", error)
+    # keeps the window open when the file is opened by double-click
+    input("\nPress Enter to close this window...")
