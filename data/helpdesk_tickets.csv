@@ -1,0 +1,41 @@
+ticket_id,created_date,category,priority,status,hours_to_resolve
+1,2026-11-03,Hardware,High,Resolved,21.5
+2,2026-11-03,Hardware,Low,Resolved,30.0
+3,2026-11-05,Hardware,Medium,In Progress,
+4,2026-11-05,Security,Low,Resolved,18.9
+5,2026-11-05,Network,High,Resolved,3.3
+6,2026-11-05,Network,Low,Resolved,2.9
+7,2026-11-06,Network,High,Resolved,2.5
+8,2026-11-06,Software,Low,Resolved,16.1
+9,2026-11-07,Hardware,Low,Resolved,10.9
+10,2026-11-07,Software,Low,Resolved,16.9
+11,2026-11-08,Network,Medium,Resolved,7.8
+12,2026-11-08,Account,Low,Resolved,3.4
+13,2026-11-13,Software,High,Resolved,1.3
+14,2026-11-15,Hardware,Medium,Resolved,29.6
+15,2026-11-18,Network,High,Resolved,4.9
+16,2026-11-18,Security,Medium,Resolved,4.4
+17,2026-11-19,Network,Low,Resolved,5.1
+18,2026-11-21,Software,Low,Resolved,17.5
+19,2026-11-22,Hardware,High,Resolved,8.5
+20,2026-11-22,Security,Medium,Resolved,13.5
+21,2026-11-23,Network,Medium,Resolved,11.6
+22,2026-11-25,Hardware,Low,Resolved,9.9
+23,2026-11-25,Network,High,Resolved,7.9
+24,2026-11-26,Hardware,Medium,Resolved,12.9
+25,2026-11-27,Security,Low,Resolved,19.5
+26,2026-11-29,Network,Medium,Resolved,7.5
+27,2026-11-30,Software,High,Resolved,8.7
+28,2026-11-30,Software,High,Resolved,4.0
+29,2026-12-01,Account,Medium,Resolved,3.3
+30,2026-12-01,Hardware,High,Resolved,22.2
+31,2026-12-02,Network,Medium,Resolved,11.0
+32,2026-12-03,Hardware,Low,Resolved,17.9
+33,2026-12-05,Network,High,Resolved,2.3
+34,2026-12-05,Hardware,Low,Resolved,16.4
+35,2026-12-05,Account,Medium,Resolved,2.9
+36,2026-12-08,Network,High,In Progress,
+37,2026-12-08,Security,Medium,Open,
+38,2026-12-10,Network,Low,Open,
+39,2026-12-13,Account,Medium,Resolved,3.4
+40,2026-12-13,Hardware,Medium,In Progress,
